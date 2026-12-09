@@ -1,15 +1,15 @@
 <!DOCTYPE html>
 <!--
   役割: CTO
-  目的: takibineko 自社HP（ポートフォリオ）v6 — 「日々の事務作業の自動化」を前面に出した構成。HP制作は実績の一部として掲載。見込み顧客向けの紹介・問い合わせ導線
+  目的: takibineko 自社HP（ポートフォリオ）v6 — 「まずは経費削減をしませんか」を前面に出した構成（2026-12-08 自動化→経費削減の訴求に変更）。HP制作は実績の一部として掲載。見込み顧客向けの紹介・問い合わせ導線
   日付: 2026-11-15
 -->
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>takibineko | 日々の事務作業を、自動化しませんか</title>
-<meta name="description" content="takibineko | 請求書・領収書の整理、問い合わせ対応、SNS投稿など、日々の事務作業の自動化をお手伝いします。HP・LP制作も承ります。">
+<title>takibineko | まずは、経費削減をしませんか</title>
+<meta name="description" content="takibineko | 毎月だれかに払い続けている代行費・利用料を、自分で持てる仕組みに置き換えて経費削減。飲食店のQRコード注文、領収書の入力、電話受付、SNS運用、HP更新など。HP・LP制作も承ります。">
 <meta name="theme-color" content="#f7f5ef">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -120,6 +120,7 @@ main,footer{margin-left:var(--rail);}
 .hero-en{font-size:clamp(0.8rem,1.5vw,1.15rem);letter-spacing:0.3em;margin-bottom:clamp(18px,3vh,30px);}
 .hero h1{font-family:var(--mincho);font-weight:600;font-size:clamp(1.42rem,4.5vw,4.3rem);line-height:1.5;letter-spacing:0.08em;}
 .hero h1 .row{display:block;}
+.hero h1 .row.inl{display:inline;}
 .hero-sub{margin-top:clamp(18px,3vh,30px);font-weight:700;font-size:clamp(0.95rem,1.5vw,1.25rem);letter-spacing:0.22em;}
 .hero-tags{margin-top:clamp(14px,2.4vh,22px);font-weight:500;font-size:clamp(0.8rem,1.1vw,0.95rem);letter-spacing:0.18em;}
 .hero-tags b{display:inline-block;width:28px;height:1px;background:var(--ink);vertical-align:middle;margin:0 14px;}
@@ -341,6 +342,8 @@ footer{position:relative;background:var(--paper);padding:clamp(48px,7vw,96px) va
   .scene{height:220vh;}
   .scene-side{display:none;}
   .scene-copy br.sp{display:inline;}
+  .hero h1 .row.inl{display:block;}
+  .hero h1 .hero-br{display:none;}
   .badge{width:88px;height:88px;right:14px;bottom:76px;}
   .badge .dot{width:36px;height:36px;}
 }
@@ -370,7 +373,7 @@ footer{position:relative;background:var(--paper);padding:clamp(48px,7vw,96px) va
 <aside class="rail">
   <a class="rail-logo" href="#top" aria-label="takibineko トップへ"><img src="2026-06-03_takibineko-assets/takibineko-logo.png" alt="takibineko"></a>
   <nav class="rail-nav" aria-label="メインナビゲーション">
-    <a href="#tasks">自動化できること</a>
+    <a href="#tasks">削減できる経費</a>
     <a href="#services">サービス</a>
     <a href="#works">実績</a>
   </nav>
@@ -385,7 +388,7 @@ footer{position:relative;background:var(--paper);padding:clamp(48px,7vw,96px) va
   <button class="burger" id="burger" aria-label="メニューを開く" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
 </header>
 <nav class="menu" id="menu" aria-label="モバイルメニュー">
-  <a href="#tasks">自動化できること<em>Automation</em></a>
+  <a href="#tasks">削減できる経費<em>Cost Cut</em></a>
   <a href="#services">サービス<em>Services</em></a>
   <a href="#works">実績<em>Works</em></a>
   <a href="#contact">ご相談<em>Contact</em></a>
@@ -404,13 +407,13 @@ footer{position:relative;background:var(--paper);padding:clamp(48px,7vw,96px) va
     <span class="bird" style="--y:26%;--s:14px;--t:48s;--dl:-28.6s"><svg viewBox="0 0 40 16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 Q11 1 20 11 Q29 1 38 12"/></svg></span>
   </div>
   <div class="hero-copy" id="hero-copy">
-    <p class="hero-en en up d1">Automate your everyday paperwork.</p>
-    <h1 id="hero-title" aria-label="あなたの日々の事務作業、すべて自動化しませんか？">
-      <span class="row" aria-hidden="true">あなたの日々の事務作業、</span>
-      <span class="row" aria-hidden="true">すべて自動化しませんか？</span>
+    <p class="hero-en en up d1">Stop paying others for what you can own.</p>
+    <h1 id="hero-title" aria-label="誰かに払い続けているそのお金、まずは経費削減しませんか？">
+      <span class="row inl" aria-hidden="true">誰かに払い続けている</span><span class="row inl" aria-hidden="true">そのお金、</span><br class="hero-br" aria-hidden="true">
+      <span class="row" aria-hidden="true">まずは経費削減しませんか？</span>
     </h1>
     <p class="hero-sub up d2">そのお手伝いを、させてください。</p>
-    <p class="hero-tags up d3">請求書・領収書<b></b>問い合わせ対応<b></b>SNS投稿</p>
+    <p class="hero-tags up d3">QRコード注文<b></b>記帳代行<b></b>電話・SNS代行</p>
   </div>
   <a class="badge up d3" href="#tasks" aria-label="下へスクロール">
     <svg class="ring" viewBox="0 0 108 108" aria-hidden="true">
@@ -431,12 +434,12 @@ footer{position:relative;background:var(--paper);padding:clamp(48px,7vw,96px) va
     <div class="about-text">
       <p class="label rv" style="margin-top:0;max-width:none;"><span>わたしのこと</span><em>About</em></p>
       <h2 class="h2 io">
-        <span class="ln"><span>毎日の「いつもの作業」を、</span></span>
-        <span class="ln" style="--d:.1s"><span>仕組みにおまかせ。</span></span>
+        <span class="ln"><span>毎月の「外注費・利用料」を、</span></span>
+        <span class="ln" style="--d:.1s"><span>自分の仕組みに。</span></span>
       </h2>
-      <p class="rv">請求書づくり、領収書の入力、問い合わせへの返信、SNSの投稿。<strong>毎日くり返している事務作業</strong>は、その多くを自動化できます。</p>
-      <p class="rv">takibinekoは、Claude・ChatGPTなどのAIと小さなプログラムを組み合わせて、<strong>あなたの仕事に合わせた自動化</strong>をつくる個人の開発者です。個人事業・小さなお店・中小企業のお手伝いをしています。</p>
-      <p class="rv">「何が自動化できるのか分からない」という段階で大丈夫です。今のやり方を聞かせていただくところから、<strong>一緒に始めさせてください</strong>。</p>
+      <p class="rv">注文・会計システムの月額料金、記帳や入力の代行費、電話代行、SNSの運用代行、ホームページの更新費。<strong>毎月だれかに払い続けているお金</strong>は、自分で持てる仕組みに置き換えれば減らせます。</p>
+      <p class="rv">takibinekoは、Claude・ChatGPTなどのAIと小さなプログラムを組み合わせて、<strong>あなたのお店・会社専用の仕組み</strong>をつくる個人の開発者です。一度つくれば、毎月の支払いを小さく抑えられます。個人事業・小さなお店・中小企業のお手伝いをしています。</p>
+      <p class="rv">「どこにいくら払っているか整理できていない」という段階で大丈夫です。今の支払いとやり方を聞かせていただくところから、<strong>一緒に始めさせてください</strong>。</p>
     </div>
     <figure class="about-photos">
       <div class="ph p1 io"><img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=1200&q=80&auto=format&fit=crop" alt="岩の浮かぶ入り江と空" loading="lazy" data-par="-0.07"></div>
@@ -448,16 +451,16 @@ footer{position:relative;background:var(--paper);padding:clamp(48px,7vw,96px) va
 
 <!-- ── Tasks ── -->
 <section class="sec tasks" id="tasks">
-  <p class="label rv"><span>自動化できること</span><em>Automation</em></p>
-  <h2 class="h2 io"><span class="ln"><span>たとえば、こんな作業を</span></span><span class="ln" style="--d:.1s"><span>おまかせにできます。</span></span></h2>
+  <p class="label rv"><span>削減できる経費</span><em>Cost Cut</em></p>
+  <h2 class="h2 io"><span class="ln"><span>たとえば、こんな出費を</span></span><span class="ln" style="--d:.1s"><span>自分の仕組みに置き換えられます。</span></span></h2>
   <ul class="task-list">
-    <li class="rv"><p class="task-before"><b>領収書・レシートの入力</b>1枚ずつ見ながら表に打ち込む</p><span class="task-arrow" aria-hidden="true"></span><p class="task-after">写真やPDFを置くだけで、<em>日付・金額・店名を読み取って経費の表に</em>まとめる</p></li>
-    <li class="rv"><p class="task-before"><b>電話・問い合わせの一次対応</b>営業時間外は出られない、折り返しに追われる</p><span class="task-arrow" aria-hidden="true"></span><p class="task-after">AIが用件を聞き取り、<em>内容を文字にして担当者へ届ける</em></p></li>
-    <li class="rv"><p class="task-before"><b>営業メール・返信文の作成</b>毎回ほぼ同じ文面を、宛先ごとに書き直す</p><span class="task-arrow" aria-hidden="true"></span><p class="task-after">相手に合わせた文面を<em>下書きまで自動で用意</em>。確認して送るだけ</p></li>
-    <li class="rv"><p class="task-before"><b>SNS・ブログの投稿</b>ネタ探し、文章づくり、投稿を毎日手作業で</p><span class="task-arrow" aria-hidden="true"></span><p class="task-after">リサーチから文章・動画の作成、<em>投稿までを毎日自動で</em>回す</p></li>
-    <li class="rv"><p class="task-before"><b>予定の調整・日々の集計</b>カレンダーや表を行き来して転記する</p><span class="task-arrow" aria-hidden="true"></span><p class="task-after">カレンダー・表・チャットを<em>つないで、転記そのものをなくす</em></p></li>
+    <li class="rv"><p class="task-before"><b>飲食店のQRコード注文・会計</b>注文システムの月額利用料を払い続けている</p><span class="task-arrow" aria-hidden="true"></span><p class="task-after">お店専用の<em>QRコード注文の仕組みを自分で持ち、月額利用料を削減</em>。メニュー変更も自分で</p></li>
+    <li class="rv"><p class="task-before"><b>領収書・記帳の入力代行</b>1枚いくら・月いくらで入力を外注している</p><span class="task-arrow" aria-hidden="true"></span><p class="task-after">写真やPDFを置くだけで、<em>日付・金額・店名を読み取って経費の表に</em>。代行費を削減</p></li>
+    <li class="rv"><p class="task-before"><b>電話代行・受付</b>営業時間外の電話を代行サービスに頼んでいる</p><span class="task-arrow" aria-hidden="true"></span><p class="task-after">AIが用件を聞き取り、<em>内容を文字にして担当者へ届ける</em>。代行費を削減</p></li>
+        <li class="rv"><p class="task-before"><b>SNS・ブログの運用代行</b>投稿づくりを外注している、または毎日手作業</p><span class="task-arrow" aria-hidden="true"></span><p class="task-after">リサーチから文章・動画の作成、<em>投稿までを毎日自動で</em>回し、運用代行費を削減</p></li>
+    <li class="rv"><p class="task-before"><b>ホームページの更新費</b>営業時間を変えるだけでも業者に頼んで費用がかかる</p><span class="task-arrow" aria-hidden="true"></span><p class="task-after">管理画面付きで<em>自分で更新でき、頼むたびの費用がかからない</em></p></li>
   </ul>
-  <p class="task-note rv">ここにない作業も、まずはお聞かせください。「毎回同じ手順でやっていること」は自動化の候補です。</p>
+  <p class="task-note rv">ここにない出費も、まずはお聞かせください。「毎月だれかに払っているお金」と「毎回同じ手順でやっている作業」は、経費削減の候補です。</p>
 </section>
 
 <!-- ── Scene ── -->
@@ -478,32 +481,32 @@ footer{position:relative;background:var(--paper);padding:clamp(48px,7vw,96px) va
   <div class="svc-head">
     <div>
       <p class="label rv"><span>サービス</span><em>Services</em></p>
-      <h2 class="h2 io"><span class="ln"><span>事務を、自動で回す。</span></span><span class="ln" style="--d:.1s"><span>そのための、4つのお手伝い。</span></span></h2>
+      <h2 class="h2 io"><span class="ln"><span>払い続ける経費を、仕組みに。</span></span><span class="ln" style="--d:.1s"><span>そのための、4つのお手伝い。</span></span></h2>
     </div>
-    <p class="rv">中心は、日々の事務作業の自動化です。お店や会社の顔になるホームページの制作も、あわせてお受けしています。</p>
+    <p class="rv">中心は、毎月の外注費・利用料を減らす仕組みづくりです。お店や会社の顔になるホームページの制作も、あわせてお受けしています。</p>
   </div>
   <ul class="svc">
     <li class="rv">
       <span class="svc-no">01</span>
-      <h3 class="svc-name">事務作業の自動化<small>Back-office Automation</small></h3>
+      <h3 class="svc-name">お店・事務の仕組みづくり<small>In-house Systems</small></h3>
       <div class="svc-desc">
-        <p>領収書の読み取り、請求・見積の作成、集計や転記など。今の手順をうかがい、AIとプログラムで「人がやらなくていい形」に組み直します。</p>
+        <p>QRコード注文、領収書の読み取り、請求・見積の作成、集計や転記など。月額のシステム利用料や入力代行費を払っている作業を、AIとプログラムで「自分のお店専用の仕組み」に置き換えます。</p>
         <p class="svc-tools">Claude API ・ OpenAI API ・ Python ・ Google Workspace ・ n8n ・ Make ・ Zapier</p>
       </div>
     </li>
     <li class="rv">
       <span class="svc-no">02</span>
-      <h3 class="svc-name">AI応答・Bot<small>AI Assistant &amp; Bot</small></h3>
+      <h3 class="svc-name">電話・受付のAI化<small>AI Reception &amp; Bot</small></h3>
       <div class="svc-desc">
-        <p>電話やチャットの一次対応、社内の「これどうするんだっけ」に答えるBotなど。SlackやLINEなど、普段お使いのツールの上で動かします。</p>
+        <p>電話代行・受付サービスの代わりに、AIが電話やチャットの一次対応をします。社内の「これどうするんだっけ」に答えるBotも。SlackやLINEなど、普段お使いのツールの上で動かします。</p>
         <p class="svc-tools">電話応答AI ・ Slack Bot ・ LINE Bot ・ Python</p>
       </div>
     </li>
     <li class="rv">
       <span class="svc-no">03</span>
-      <h3 class="svc-name">SNS・発信の自動化<small>Social &amp; Content Automation</small></h3>
+      <h3 class="svc-name">SNS運用の内製化<small>Social &amp; Content</small></h3>
       <div class="svc-desc">
-        <p>リサーチから文章・動画の生成、投稿までを無人で回す仕組みを構築します。</p>
+        <p>リサーチから文章・動画の生成、投稿までを無人で回す仕組みを構築し、運用代行に頼らず発信を続けられるようにします。</p>
         <p class="svc-tools">Threads API ・ YouTube Shorts ・ note自動投稿 ・ 動画生成</p>
       </div>
     </li>
@@ -511,14 +514,14 @@ footer{position:relative;background:var(--paper);padding:clamp(48px,7vw,96px) va
       <span class="svc-no">04</span>
       <h3 class="svc-name">HP / LP 制作<small>Websites &amp; Landing Pages</small></h3>
       <div class="svc-desc">
-        <p>業種の雰囲気に合わせたホームページを制作します。オーナー自身がブラウザで更新できる管理画面付きの構成にも対応します。</p>
+        <p>業種の雰囲気に合わせたホームページを制作します。オーナー自身がブラウザで更新できる管理画面付きなら、更新のたびの費用がかかりません。</p>
         <p class="svc-tools">HTML / CSS / JS ・ Next.js ・ Three.js ・ GSAP</p>
       </div>
     </li>
   </ul>
   <div class="steps">
-    <div class="step rv"><p class="step-no">1</p><h3>今の作業を聞かせてください</h3><p>どんな手順で、どのくらい時間がかかっているか。初回のご相談は無料です。</p></div>
-    <div class="step rv" style="--d:.1s"><p class="step-no">2</p><h3>小さくつくって、試す</h3><p>いちばん手間のかかっている作業をひとつ選び、まず動くものをお見せします。</p></div>
+    <div class="step rv"><p class="step-no">1</p><h3>今の支払いを聞かせてください</h3><p>どこに毎月いくら払っているか、どのくらい手間がかかっているか。初回のご相談は無料です。</p></div>
+    <div class="step rv" style="--d:.1s"><p class="step-no">2</p><h3>小さくつくって、試す</h3><p>いちばん費用や手間のかかっているものをひとつ選び、まず動くものをお見せします。</p></div>
     <div class="step rv" style="--d:.2s"><p class="step-no">3</p><h3>使いながら、広げる</h3><p>実際に使っていただきながら調整し、ほかの作業にも順に広げていきます。</p></div>
   </div>
 </section>
@@ -531,7 +534,7 @@ footer{position:relative;background:var(--paper);padding:clamp(48px,7vw,96px) va
   <div class="work-sub" style="margin-top:clamp(36px,5vw,64px);">
     <a class="work-card rv" href="#contact">
       <span class="no">01</span>
-      <p class="work-cat">事務の自動化</p>
+      <p class="work-cat">入力代行費の削減</p>
       <h3 class="work-title">領収書の読み取り<br>→ 経費レポート作成</h3>
       <p class="work-desc">領収書・レシートの画像やPDFをまとめて読み取り、日付・店舗名・金額・カテゴリを抽出して経費の一覧（CSV）にするツール。</p>
       <p class="work-tools">Python ・ Claude API（画像の読み取り）</p>
@@ -539,7 +542,7 @@ footer{position:relative;background:var(--paper);padding:clamp(48px,7vw,96px) va
     </a>
     <a class="work-card rv" href="#contact" style="--d:.12s">
       <span class="no">02</span>
-      <p class="work-cat">AI応答</p>
+      <p class="work-cat">電話代行費の削減</p>
       <h3 class="work-title">電話応答AI<br>の開発</h3>
       <p class="work-desc">着信時に自動応答し、用件を聞き取って担当者にテキストで転送するAIシステム。営業時間外の問い合わせ対応を無人化。</p>
       <p class="work-tools">Claude API ・ Python ・ Twilio ・ FastAPI</p>
@@ -547,7 +550,7 @@ footer{position:relative;background:var(--paper);padding:clamp(48px,7vw,96px) va
     </a>
     <a class="work-card rv" href="#contact">
       <span class="no">03</span>
-      <p class="work-cat">発信の自動化</p>
+      <p class="work-cat">SNS運用の内製化</p>
       <h3 class="work-title">楽天アフィリエイト<br>自動投稿システム</h3>
       <p class="work-desc">商品リサーチ→文章生成→Threads投稿までを自動化。Claude APIで自然な文体に統一し、毎日配信。</p>
       <p class="work-tools">Python ・ 楽天 API ・ Threads API ・ Claude API</p>
@@ -590,12 +593,12 @@ footer{position:relative;background:var(--paper);padding:clamp(48px,7vw,96px) va
   </div>
   <p class="label rv"><span>ご相談</span><em>Contact</em></p>
   <h2 class="contact-title io">
-    <span class="ln"><span>「これ、自動化できる？」</span></span>
+    <span class="ln"><span>「この出費、減らせる？」</span></span>
     <span class="ln" style="--d:.12s"><span>から、ご相談ください。</span></span>
   </h2>
   <div class="contact-grid">
     <div class="rv">
-      <p class="contact-lead">毎日の事務作業の自動化を中心に、Bot開発・HP制作まで、どんな小さなことでもご相談いただけます。初回相談は無料です。</p>
+      <p class="contact-lead">毎月の外注費・利用料の削減を中心に、Bot開発・HP制作まで、どんな小さなことでもご相談いただけます。初回相談は無料です。</p>
       <div class="contact-actions">
         <a class="btn" href="mailto:baseball.masa.89@gmail.com"><span>メールで相談してみる</span><i>→</i></a>
         <a class="link" href="https://www.instagram.com/takibi__neko" target="_blank" rel="noopener">Instagram でメッセージ</a>
@@ -604,8 +607,8 @@ footer{position:relative;background:var(--paper);padding:clamp(48px,7vw,96px) va
     <div class="fit rv" style="--d:.15s">
       <h3>こんな方に</h3>
       <ul>
-        <li>毎日の事務作業に時間を取られている</li>
-        <li>何が自動化できるのか、まず知りたい</li>
+        <li>代行費や月額利用料が毎月かさんでいる</li>
+        <li>どこが削減できるのか、まず知りたい</li>
         <li>AIを仕事に取り入れてみたい</li>
         <li>お店や会社のHPをつくりたい</li>
       </ul>
@@ -623,10 +626,10 @@ footer{position:relative;background:var(--paper);padding:clamp(48px,7vw,96px) va
   <div class="foot-top">
     <div class="foot-brand">
       <img src="2026-06-03_takibineko-assets/takibineko-logo.png" alt="" loading="lazy">
-      <p>事務作業の自動化 × AI × Web制作</p>
+      <p>経費削減 × AI × Web制作</p>
     </div>
     <nav class="foot-nav" aria-label="フッターナビゲーション">
-      <a href="#tasks">自動化できること</a>
+      <a href="#tasks">削減できる経費</a>
       <a href="#services">サービス</a>
       <a href="#works">実績</a>
       <a href="#contact">ご相談</a>
