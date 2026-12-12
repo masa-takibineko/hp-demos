@@ -262,3 +262,5 @@ p+p{margin-top:1em}
 .doc table.penalty th,.doc table.penalty td{border:1px solid var(--line);padding:.7em .9em;text-align:left;vertical-align:top}
 .doc table.penalty th{background:var(--surface);font-weight:500}
 .doc table.penalty td:last-child{white-space:nowrap}
+.doc table.penalty th,.doc table.penalty td{display:table-cell !important;width:auto !important}
+.doc table.penalty th:last-child,.doc table.penalty td:last-child{width:7.5em !important}
