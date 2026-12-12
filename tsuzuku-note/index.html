@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<!--
+  役割：CTO
+  目的：心理学で勉強を続ける週1コミュニティ「つづくノート」の募集ページ（参加希望者向け）
+  日付：2026-12-10
+-->
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>つづくノート｜心理学で、勉強を続ける週1回の報告会</title>
+<meta name="description" content="資格の勉強をがんばる人のための、少人数のオンライン報告会。心理学の方法をひと月にひとつ選んで続け、毎週仲間に報告します。月500円・1グループ10人まで。">
+<meta property="og:title" content="つづくノート｜心理学で、勉強を続ける週1回の報告会">
+<meta property="og:description" content="続かないのは、意志が弱いからじゃない。心理学の方法をひと月かけて続け、週1回仲間に報告する少人数コミュニティ。月500円。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Zen+Kaku+Gothic+New:wght@400;500&family=Klee+One:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+</head>
+<body>
+
+<!-- 冒頭の演出：ノートから紙飛行機が飛び立ち、画面がフェードで消える（約2.5秒・クリックで飛ばせる・動きを減らす設定の人には出さない） -->
+<div class="intro" id="intro" aria-hidden="true">
+  <svg viewBox="0 0 400 300" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <mask id="trailMask" maskUnits="userSpaceOnUse" x="-100" y="-200" width="700" height="600">
+        <path class="trail-draw" d="M200 196 C150 160 132 104 204 92 S330 58 470 -40" stroke="#fff" stroke-width="8" pathLength="1"/>
+      </mask>
+    </defs>
+    <path d="M200 196 C150 160 132 104 204 92 S330 58 470 -40" stroke="#7d97b3" stroke-width="2.2" stroke-dasharray="2 8" mask="url(#trailMask)"/>
+    <g transform="translate(80,-14)">
+      <path d="M24 206 Q72 190 120 206 Q168 190 216 206 L216 272 Q168 256 120 272 Q72 256 24 272 Z" fill="#fffdf8" stroke="#3d3a35" stroke-width="2.2"/>
+      <path d="M120 206 L120 272" stroke="#3d3a35" stroke-width="1.6"/>
+      <path d="M38 222 Q70 212 106 222 M38 238 Q70 228 106 238 M38 254 Q62 246 86 252 M134 222 Q170 212 202 222 M134 238 Q160 230 184 236" stroke="#c9c1b3" stroke-width="1.6"/>
+    </g>
+    <g class="plane">
+      <path d="M24 0 L-18 -13 L-7 2 Z" fill="#fffdf8" stroke="#3d3a35" stroke-width="2.2"/>
+      <path d="M24 0 L-7 2 L-12 15 Z" fill="#f1ece2" stroke="#3d3a35" stroke-width="2.2"/>
+      <animateMotion dur="2.15s" begin="0s" fill="freeze" rotate="auto" keyPoints="0;0;1" keyTimes="0;0.21;1" calcMode="spline" keySplines="0 0 1 1;0.45 0 0.35 1" path="M200 196 C150 160 132 104 204 92 S330 58 470 -40"/>
+    </g>
+    <text x="200" y="292" text-anchor="middle" class="intro-name">つづくノート</text>
+  </svg>
+</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="#top">つづくノート<small>tsuzuku note</small></a>
+    <a class="btn small js-join" href="#join">参加する</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ========== HERO ========== -->
+<section class="hero">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="sticky">資格の勉強をがんばる人の、週1回の報告会</span>
+      <h1>続かないのは、<br><span class="circled">意志<svg viewBox="0 0 120 60" aria-hidden="true"><path d="M8 34 C 6 12, 60 4, 104 14 C 124 20, 116 50, 70 54 C 30 58, 4 48, 12 26"/></svg></span>が弱いから<br>じゃない。</h1>
+      <p class="lead">やる気に頼らず、続く仕組みをつくる。心理学の方法をひと月にひとつ選んで続け、毎週仲間に報告し、お互いの使っている方法を紹介し合う。そんな少人数のオンラインコミュニティです。</p>
+      <div class="facts">
+        <span>月500円</span>
+        <span>1グループ10人まで</span>
+        <span>毎週土曜 21:30〜（30分・Google Meet）</span>
+      </div>
+      <div class="cta">
+        <a class="btn solid js-join" href="#join">参加を申し込む</a>
+        <p class="note">いつでも解約できます</p>
+      </div>
+    </div>
+    <div class="hero-photos reveal" aria-hidden="true">
+      <figure class="p1"><img src="assets/desk-writing.jpg" alt="" width="1600" height="1067"></figure>
+      <figure class="p2"><img src="assets/window-notebook.jpg" alt="" width="1600" height="1200"></figure>
+      <span class="sticky">今月は<br>過去問を毎朝1問</span>
+    </div>
+  </div>
+</section>
+
+<!-- ========== こんな人へ ========== -->
+<section class="for" aria-labelledby="for-title">
+  <div class="narrow">
+    <span class="label reveal">For you</span>
+    <h2 id="for-title" class="reveal">こんなこと、<wbr>ありませんか。</h2>
+    <ul class="checklist reveal">
+      <li><svg viewBox="0 0 22 22" aria-hidden="true"><rect x="1" y="3" width="18" height="18" rx="2"/><path d="M5 12 l4 4 L21 2"/></svg>テキストを買って始めたのに、3日目から開いていない</li>
+      <li><svg viewBox="0 0 22 22" aria-hidden="true"><rect x="1" y="3" width="18" height="18" rx="2"/><path d="M5 12 l4 4 L21 2"/></svg>机に向かっても、気づくとスマホを触っている</li>
+      <li><svg viewBox="0 0 22 22" aria-hidden="true"><rect x="1" y="3" width="18" height="18" rx="2"/><path d="M5 12 l4 4 L21 2"/></svg>ひとりで勉強していると、サボっても誰にも気づかれない</li>
+      <li><svg viewBox="0 0 22 22" aria-hidden="true"><rect x="1" y="3" width="18" height="18" rx="2"/><path d="M5 12 l4 4 L21 2"/></svg>「やる気が出たらやろう」と思って、一日が終わる</li>
+    </ul>
+    <p class="after-check reveal">それは、あなたの意志が弱いからではありません。<br>続けるための「やり方」と「報告する相手」が、まだないだけです。</p>
+  </div>
+</section>
+
+<!-- ========== CONCEPT ========== -->
+<section class="concept" aria-labelledby="concept-title">
+  <div class="wrap">
+    <figure class="reveal"><img src="assets/books-notes.jpg" alt="開いたノートとテキスト" width="1600" height="1067" loading="lazy"></figure>
+    <div>
+      <span class="label reveal">Concept</span>
+      <h2 id="concept-title" class="reveal">学ぶ場ではなく、<br>続ける場です。</h2>
+      <ol class="points">
+        <li class="reveal">
+          <h3>心理学の方法を、ひと月かけて続ける</h3>
+          <p>勉強や集中に役立つ心理学の方法を、ひとつ選んで続けます。1週間試して終わりにはせず、少なくとも1か月は同じ方法を続けます。手ごたえがあれば、身につくまで2〜3か月続けても大丈夫です。</p>
+        </li>
+        <li class="reveal">
+          <h3>毎週、続けられたかを報告する</h3>
+          <p>その月の方法を使って「いつ・どこで・何をやるか」を一言で宣言し、翌週にできたかどうかを報告します。できなかった週も、なぜ止まったかを話せば十分です。</p>
+        </li>
+        <li class="reveal">
+          <h3>使っている方法を、紹介し合う</h3>
+          <p>参加者それぞれが、自分の使っている心理学のテクニックを紹介します。気になった方法は、ほかの人も次の1か月で試してみる。目指す資格はちがっても、続けるための工夫は持ち寄れます。</p>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 毎週の流れ ========== -->
+<section class="flow" aria-labelledby="flow-title">
+  <div class="wrap">
+    <span class="label reveal">Weekly</span>
+    <h2 id="flow-title" class="reveal">毎週の報告会は、<wbr>30分。</h2>
+    <div class="flow-sheet grid-paper reveal">
+      <div class="flow-head">
+        <span class="sticky">ある週の進め方</span>
+        <p>毎週土曜 21:30〜22:00／Google Meet</p>
+      </div>
+      <ol class="timeline">
+        <li><time>0:00<small>3分</small></time><div><b>はじめに</b><span>今週の流れの確認と、ひとことずつ今週の調子を。</span></div></li>
+        <li><time>0:03<small>20分</small></time><div><b>ひとり2分の報告</b><span>先週の宣言はできたか。止まったなら、どこで止まったか。最後に来週の宣言まで。画面に出すタイマーで時間を区切り、聞く人は責めずに一言だけ返します。</span></div></li>
+        <li><time>0:23<small>7分</small></time><div><b>テクニック紹介</b><span>その週の担当の1〜2人が、自分の使っている心理学の方法を紹介します。気になった人は、次の1か月で試してみます。</span></div></li>
+      </ol>
+      <div class="between">
+        <span class="sticky">ふだんの日</span>
+        <p>報告会のほかに、毎日の投稿や課題はありません。グループチャットもありません。日程のお知らせは、Googleカレンダーの招待とメールで届きます。続けることが目的なので、負担は増やしません。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 心理学テーマ ========== -->
+<section class="themes-sec" aria-labelledby="themes-title">
+  <div class="wrap">
+    <span class="label reveal">Psychology</span>
+    <h2 id="themes-title" class="reveal">ひと月に、<wbr>ひとつだけ。</h2>
+    <div class="why-month reveal">
+      <p class="why-lead">新しい方法は、すぐには身につきません。だから、毎週ちがう方法を試すのではなく、<b>ひと月にひとつの方法を、少なくとも1か月続けます。</b></p>
+      <ul class="why-facts">
+        <li><b>約2か月</b><span>新しい行動が習慣になるまでにかかった日数の中央値は66日でした（人により18〜254日）。</span><cite>Lally et al. (2010)</cite></li>
+        <li><b>3〜5か月</b><span>複数の研究をまとめた2024年の論文では、中央値は59〜66日、平均では106〜154日。4日で身につく人も、11か月かかる人もいました。</span><cite>Singh et al. (2024)</cite></li>
+        <li><b>半年ほど</b><span>行動の種類でも差があり、ジム通いのように手間のかかる習慣は数か月〜半年ほど、手洗いのような簡単な習慣は数週間でした。</span><cite>Buyalskaya et al. (2023)</cite></li>
+      </ul>
+      <p class="note">「21日で習慣になる」という話には、研究の裏づけがありません。続かなくても、それは普通のことです。</p>
+    </div>
+    <h3 class="themes-title reveal">最初の月は、全員でこの方法から始めます。</h3>
+    <ul class="themes single">
+      <li class="reveal"><h3>「もし〜なら、〜する」と決める（実行意図）</h3><p>やることを「いつ・どこで」まで決めておくと、行動に移しやすくなる。毎週の宣言はこの考え方です。</p><cite>Gollwitzer (1999)／Gollwitzer &amp; Sheeran (2006)</cite></li>
+    </ul>
+    <p class="note reveal" style="margin-top:1.2em">2か月目からは、参加者それぞれが使っている方法を紹介し合い、気になったものを試していきます。どんな方法が出てくるかは、報告会でのお楽しみです。</p>
+    <div class="stance reveal">
+      <p><b>心理学の扱い方について：</b>主催者が紹介する方法には、論文や専門書の出典を添えます。参加者どうしの紹介は体験談として聞き、合うかどうかは自分で試して確かめます。「必ず成績が上がる」といった約束はしません。効果には個人差があり、合わなければ別の方法を試せば大丈夫です。</p>
+      <p>また、このコミュニティは治療やカウンセリングの場ではありません。心や体の不調があるときは、医療機関などの専門家にご相談ください。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 宣言カード体験 ========== -->
+<section class="try" aria-labelledby="try-title">
+  <div class="wrap">
+    <div>
+      <span class="label reveal">Try</span>
+      <h2 id="try-title" class="reveal">来週の宣言を、<br>つくってみませんか。</h2>
+      <p class="reveal dim">報告会の最後に書く「宣言」は、こんな一文です。3つ選ぶだけで、あなたの宣言ができます。</p>
+      <form class="picker reveal" id="picker" onsubmit="return false">
+        <label>いつ
+          <select id="pk-when">
+            <option>朝、歯をみがいたら</option>
+            <option>通勤の電車に乗ったら</option>
+            <option selected>夕食の片付けが終わったら</option>
+            <option>お風呂から上がったら</option>
+            <option>昼休みにごはんを食べ終えたら</option>
+          </select>
+        </label>
+        <label>どこで
+          <select id="pk-where">
+            <option selected>リビングの机で</option>
+            <option>自分の部屋で</option>
+            <option>電車の中で</option>
+            <option>近くのカフェで</option>
+            <option>職場の休憩スペースで</option>
+          </select>
+        </label>
+        <label>何を
+          <select id="pk-what">
+            <option selected>過去問を1問だけ解く</option>
+            <option>単語を10個、何も見ずに書き出す</option>
+            <option>テキストを1ページ読む</option>
+            <option>昨日やったところを3分で思い出す</option>
+            <option>タイマーを15分かけて取りかかる</option>
+          </select>
+        </label>
+      </form>
+    </div>
+    <div class="card-stage reveal">
+      <div class="decl" id="decl" aria-live="polite">
+        <small>来週の宣言</small>
+        <p>もし<em id="d-when">夕食の片付けが終わったら</em>、<em id="d-where">リビングの机で</em><em id="d-what">過去問を1問だけ解く</em>。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 料金・参加の流れ ========== -->
+<section class="price" id="join" aria-labelledby="price-title">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="label">Join</span>
+      <h2 id="price-title">参加のしかた</h2>
+      <div class="price-card">
+        <p class="amount">500円<small>／月（税込）</small></p>
+        <ul class="spec">
+          <li><b>人数</b><span>1グループ10人まで（少人数でも開催します）</span></li>
+          <li><b>開催</b><span>毎週土曜 21:30〜22:00（30分・Google Meet）<small class="sub">参加者の都合により、木曜 21:30 に変える場合があります</small></span></li>
+          <li><b>連絡</b><span>Googleカレンダーの招待とメール（グループチャットはありません）</span></li>
+          <li><b>支払い</b><span>クレジットカード（Stripe）で毎月自動更新</span></li>
+          <li><b>解約</b><span>いつでもお支払い管理ページから。次の更新日より前に解約すれば、それ以降は請求されません</span></li>
+        </ul>
+        <a class="btn solid js-join" href="#join" data-role="pay">申し込んで支払う</a>
+        <p class="note" style="margin-top:1em">お申し込みには<a href="rules.html">参加のルール</a>（録画・無断公開・勧誘の禁止と違約金）への同意が必要です。</p>
+        <p class="note js-join-note" style="margin-top:1em">お支払いはStripeの画面で行います。カード情報がこのサイトに保存されることはありません。</p>
+      </div>
+    </div>
+    <div class="reveal">
+      <h3 style="margin:.4em 0 1em">申し込みから初回まで</h3>
+      <ol class="steps">
+        <li><div><b>申し込みと支払い</b><span>ニックネームと目指している資格を入力し、カードで支払います。</span></div></li>
+        <li><div><b>カレンダーの招待が届く</b><span>24時間以内に、申し込み時のメールアドレスへGoogleカレンダーの招待が届きます。報告会のMeetのリンクは、この招待の中にあります。</span></div></li>
+        <li><div><b>初回の報告会へ</b><span>土曜の21:30に、招待のリンクから参加します。Meetでの表示名は、申し込み時のニックネームにしてください。初回は自己紹介と、最初の宣言づくりから始めます。</span></div></li>
+      </ol>
+      <p class="note" style="margin-top:1.4em">定員に達したときは申し込みを締め切り、次のグループの募集をお知らせします。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 主催者 ========== -->
+<section class="host" aria-labelledby="host-title">
+  <div class="narrow">
+    <span class="label reveal">Host</span>
+    <h2 id="host-title" class="reveal">主催者より</h2>
+    <div class="note-sheet grid-paper reveal">
+      <!-- 主催者のイラスト（個人が特定されないよう写真は使わない）。紙飛行機とノート -->
+      <figure class="host-photo host-illust" aria-hidden="true"><svg viewBox="0 0 240 300" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M108 196 C60 170 52 118 104 104" stroke="#7d97b3" stroke-width="2" stroke-dasharray="2 7"/>
+        <path d="M104 104 L200 58 L150 124 Z" fill="#fffdf8" stroke="#3d3a35" stroke-width="2.2"/>
+        <path d="M200 58 L140 100 L150 124 M140 100 L104 104" stroke="#3d3a35" stroke-width="2.2"/>
+        <path d="M24 206 Q72 190 120 206 Q168 190 216 206 L216 272 Q168 256 120 272 Q72 256 24 272 Z" fill="#fffdf8" stroke="#3d3a35" stroke-width="2.2"/>
+        <path d="M120 206 L120 272" stroke="#3d3a35" stroke-width="1.6"/>
+        <path d="M38 222 Q70 212 106 222 M38 238 Q70 228 106 238 M38 254 Q62 246 86 252 M134 222 Q170 212 202 222 M134 238 Q160 230 184 236" stroke="#c9c1b3" stroke-width="1.6"/>
+        <path d="M150 250 l8 8 l18 -20" stroke="#c2473d" stroke-width="2.6"/>
+      </svg></figure>
+      <blockquote>
+        <p>わたしは心理学のテクニックを使って勉強を続け、パイロットになりました。いまは同じやり方で、起業に向けて自分の価値観や好きなものを書き出し、それに沿って動く練習を続けています。</p>
+        <p>やってみてわかったのは、方法を知るだけでは続かないということ。誰かに「今週はこうだった」と話せる場があると、不思議と手が止まりにくくなります。</p>
+        <p>目指すものは違っても、がんばりを続けたい気持ちは同じ。そんな人たちと、毎週少しずつ進める場をつくりたいと思っています。</p>
+      </blockquote>
+      <p class="sign">つづくノート 主催</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FAQ ========== -->
+<section class="faq" aria-labelledby="faq-title">
+  <div class="narrow">
+    <span class="label reveal">Q&amp;A</span>
+    <h2 id="faq-title" class="reveal">よくある質問</h2>
+    <div class="reveal">
+      <details><summary>心理学の知識がなくても参加できますか？</summary><p>はい、大丈夫です。最初の月は全員で同じ方法から始め、報告会で説明するので、予習もいりません。</p></details>
+      <details><summary>どんな資格を目指している人が参加していますか？</summary><p>資格の種類は問いません。語学・国家資格・検定など、何かに向けて勉強を続けたい人なら歓迎です。</p></details>
+      <details><summary>毎週参加できないときは？</summary><p>欠席しても大丈夫です。連絡もいりません。次に参加したときに、2週間分をまとめて報告してください。</p></details>
+      <details><summary>顔を出す必要はありますか？</summary><p>できれば顔を出してもらえると話しやすいですが、カメラオフでも参加できます。</p></details>
+      <details><summary>解約はどうすればいいですか？</summary><p>ページ下の「お支払い・解約」から、ご自身でいつでも解約できます。次の更新日より前に解約すれば、それ以降は請求されません。支払い済みの月の返金はありません。</p></details>
+      <details><summary>1か月続けても合わなかったら？</summary><p>翌月は別の方法に切り替えて大丈夫です。逆に手ごたえがあれば、翌月も同じ方法を続けてかまいません。習慣になるまでには、ふつう2か月以上かかります。</p></details>
+      <details><summary>参加のルールはありますか？</summary><p>勧誘・営業、話した内容を外に出すこと、録画・録音・撮影は禁止です。安心して話せる場にするためのルールで、違反したときの違約金（録画・無断公開は1件30万円、勧誘・営業は1件10万円）も含めて、申し込み時に同意していただきます。くわしくは<a href="rules.html">参加のルール</a>をご覧ください。</p></details>
+      <details><summary>途中から参加できますか？</summary><p>グループに空きがあれば、いつからでも参加できます。満員のときは、次のグループの募集をお待ちください。</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FINAL CTA ========== -->
+<section class="final">
+  <div class="wrap">
+    <div class="grid-paper reveal">
+      <span class="sticky">10人まで</span>
+      <h2 style="margin-top:1em">来週の自分に、<br>報告する<wbr>相手を<wbr>つくろう。</h2>
+      <p>月500円・週1回30分。いつでも解約できます。</p>
+      <a class="btn solid js-join" href="#join" data-role="pay">参加を申し込む</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <p>つづくノート｜心理学で、勉強を続ける週1回の報告会</p>
+      <p class="credit">Photos: Unsplash</p>
+    </div>
+    <nav>
+      <a href="legal.html">特定商取引法に基づく表記</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="rules.html">参加のルール</a>
+      <a class="js-portal" href="#">お支払い・解約</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var el = document.getElementById('intro');
+  if (!el) return;
+  var done = function(){ if (el && el.parentNode) el.parentNode.removeChild(el); el = null; };
+  try { if (sessionStorage.getItem('tn-intro')) { done(); return; } sessionStorage.setItem('tn-intro','1'); } catch(e) {}
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) { done(); return; }
+  el.addEventListener('click', function(){ el.classList.add('skip'); setTimeout(done, 400); });
+  el.addEventListener('animationend', function(ev){ if (ev.target === el) done(); });
+  setTimeout(done, 4000);
+})();
+</script>
+<script>
+(function(){
+  var cfg = window.SITE_CONFIG || {};
+
+  // 申し込みボタン：Stripe支払いリンクがあれば差し替え。なければ「準備中」
+  document.querySelectorAll('[data-role="pay"]').forEach(function(a){
+    if (cfg.paymentLink) {
+      a.href = cfg.paymentLink;
+      a.rel = 'noopener';
+    } else {
+      a.textContent = '申し込み受付の準備中です';
+      a.setAttribute('aria-disabled','true');
+    }
+  });
+
+  // お支払い・解約リンク
+  document.querySelectorAll('.js-portal').forEach(function(a){
+    if (cfg.portalUrl) { a.href = cfg.portalUrl; a.rel = 'noopener'; }
+    else { a.removeAttribute('href'); a.title = '準備中'; }
+  });
+
+  // 宣言カード
+  var map = {'pk-when':'d-when','pk-where':'d-where','pk-what':'d-what'};
+  var card = document.getElementById('decl');
+  Object.keys(map).forEach(function(id){
+    document.getElementById(id).addEventListener('change', function(e){
+      document.getElementById(map[id]).textContent = e.target.value;
+      card.classList.add('bump');
+      setTimeout(function(){ card.classList.remove('bump'); }, 250);
+    });
+  });
+
+  // スクロールで出現
+  var els = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) { els.forEach(function(el){ el.classList.add('is-in'); }); return; }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); }
+    });
+  }, {rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(el){ io.observe(el); });
+})();
+</script>
+</body>
+</html>
