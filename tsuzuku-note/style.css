@@ -247,12 +247,22 @@ p+p{margin-top:1em}
 .host-illust{background:#fffdf8}
 .host-illust svg{width:100%;height:auto;display:block}
 .themes.single{grid-template-columns:1fr;max-width:720px}
-/* 冒頭の演出（紙飛行機） */
-.intro{position:fixed;inset:0;z-index:200;background:var(--bg);display:grid;place-items:center;cursor:pointer;animation:introOut .8s ease 2.15s forwards}
-.intro svg{width:min(440px,84vw);height:auto;overflow:visible}
-.intro .trail-draw{stroke-dasharray:1;stroke-dashoffset:1;animation:trailDraw 1.7s cubic-bezier(.45,0,.35,1) .45s forwards}
-.intro .intro-name{font-family:var(--mincho);font-size:15px;letter-spacing:.3em;fill:var(--text-dim);stroke:none;opacity:0;animation:nameIn .6s ease .2s forwards}
+/* 冒頭の演出（飛行機の離陸） */
+.intro{position:fixed;inset:0;z-index:200;background:var(--bg);display:grid;place-items:center;cursor:pointer;animation:introOut .8s ease 3.2s forwards}
+.intro svg{width:min(480px,88vw);height:auto;overflow:visible}
+.intro .jet{transform-box:fill-box;transform-origin:center;animation:takeoff 2.6s linear .3s both}
+.intro .gear{animation:gearUp .3s ease 1.5s forwards}
+.intro .trail-draw{stroke-dasharray:1;stroke-dashoffset:1;animation:trailDraw 1.35s cubic-bezier(.3,0,.8,.6) 1.55s forwards}
+.intro .intro-copy{font-family:var(--mincho);font-size:17px;letter-spacing:.14em;fill:var(--text);stroke:none;opacity:0;animation:nameIn .7s ease 1.4s forwards}
+.intro .intro-name{font-family:var(--mincho);font-size:12px;letter-spacing:.32em;fill:var(--text-dim);stroke:none;opacity:0;animation:nameIn .7s ease 1.7s forwards}
 .intro.skip{animation:introOut .35s ease forwards}
+@keyframes takeoff{
+  0%{transform:translate(0,0) rotate(0) scale(1);animation-timing-function:cubic-bezier(.45,0,.9,.7)}
+  35%{transform:translate(108px,0) rotate(0) scale(1);animation-timing-function:ease-out}
+  48%{transform:translate(160px,-6px) rotate(-11deg) scale(.96);animation-timing-function:cubic-bezier(.3,0,.8,.6)}
+  100%{transform:translate(430px,-200px) rotate(-16deg) scale(.32)}
+}
+@keyframes gearUp{to{opacity:0}}
 @keyframes trailDraw{to{stroke-dashoffset:0}}
 @keyframes nameIn{to{opacity:1}}
 @keyframes introOut{to{opacity:0;visibility:hidden}}
@@ -264,3 +274,4 @@ p+p{margin-top:1em}
 .doc table.penalty td:last-child{white-space:nowrap}
 .doc table.penalty th,.doc table.penalty td{display:table-cell !important;width:auto !important}
 .doc table.penalty th:last-child,.doc table.penalty td:last-child{width:7.5em !important}
+.themes-lead{max-width:40em;margin:1.6em 0 2em;font-size:1rem;line-height:2}

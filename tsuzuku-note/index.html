@@ -21,26 +21,35 @@
 </head>
 <body>
 
-<!-- 冒頭の演出：ノートから紙飛行機が飛び立ち、画面がフェードで消える（約2.5秒・クリックで飛ばせる・動きを減らす設定の人には出さない） -->
+<!-- 冒頭の演出：滑走路から飛行機が離陸して飛び去り、キャッチコピーのあと画面がフェードで消える（約3.4秒・クリックで飛ばせる・動きを減らす設定の人には出さない） -->
 <div class="intro" id="intro" aria-hidden="true">
   <svg viewBox="0 0 400 300" fill="none" stroke-linecap="round" stroke-linejoin="round">
     <defs>
       <mask id="trailMask" maskUnits="userSpaceOnUse" x="-100" y="-200" width="700" height="600">
-        <path class="trail-draw" d="M200 196 C150 160 132 104 204 92 S330 58 470 -40" stroke="#fff" stroke-width="8" pathLength="1"/>
+        <path class="trail-draw" d="M178 206 C230 196 300 150 470 40" stroke="#fff" stroke-width="10" pathLength="1"/>
       </mask>
     </defs>
-    <path d="M200 196 C150 160 132 104 204 92 S330 58 470 -40" stroke="#7d97b3" stroke-width="2.2" stroke-dasharray="2 8" mask="url(#trailMask)"/>
-    <g transform="translate(80,-14)">
-      <path d="M24 206 Q72 190 120 206 Q168 190 216 206 L216 272 Q168 256 120 272 Q72 256 24 272 Z" fill="#fffdf8" stroke="#3d3a35" stroke-width="2.2"/>
-      <path d="M120 206 L120 272" stroke="#3d3a35" stroke-width="1.6"/>
-      <path d="M38 222 Q70 212 106 222 M38 238 Q70 228 106 238 M38 254 Q62 246 86 252 M134 222 Q170 212 202 222 M134 238 Q160 230 184 236" stroke="#c9c1b3" stroke-width="1.6"/>
+    <!-- 飛行機雲 -->
+    <path d="M178 206 C230 196 300 150 470 40" stroke="#7d97b3" stroke-width="2" stroke-dasharray="2 8" mask="url(#trailMask)"/>
+    <!-- 滑走路 -->
+    <path d="M10 222 L390 222" stroke="#3d3a35" stroke-width="2"/>
+    <path d="M30 230 L60 230 M90 230 L120 230 M150 230 L180 230 M210 230 L240 230 M270 230 L300 230 M330 230 L360 230" stroke="#c9c1b3" stroke-width="2"/>
+    <!-- 飛行機（横から見た旅客機） -->
+    <g transform="translate(70,204)">
+      <g class="jet">
+        <path d="M-58 -2 L-80 6 L-76 10 L-50 6 Z" fill="#f1ece2" stroke="#3d3a35" stroke-width="1.8"/>
+        <path d="M-56 -10 L-72 -38 L-60 -38 L-36 -10 Z" fill="#fffdf8" stroke="#3d3a35" stroke-width="1.8"/>
+        <path d="M-74 0 C-74 -7 -68 -10 -56 -10 L48 -10 C64 -10 76 -5 82 2 C76 8 64 10 48 10 L-58 10 C-70 10 -74 6 -74 0 Z" fill="#fffdf8" stroke="#3d3a35" stroke-width="2"/>
+        <path d="M-66 3 L66 3" stroke="#7d97b3" stroke-width="1.6"/>
+        <path d="M62 -5 L72 -4 L70 0 L60 -1 Z" fill="#3d3a35"/>
+        <g fill="#7d97b3"><circle cx="-44" cy="-3" r="1.5"/><circle cx="-36" cy="-3" r="1.5"/><circle cx="-28" cy="-3" r="1.5"/><circle cx="-20" cy="-3" r="1.5"/><circle cx="-12" cy="-3" r="1.5"/><circle cx="-4" cy="-3" r="1.5"/><circle cx="4" cy="-3" r="1.5"/><circle cx="12" cy="-3" r="1.5"/><circle cx="20" cy="-3" r="1.5"/><circle cx="28" cy="-3" r="1.5"/><circle cx="36" cy="-3" r="1.5"/><circle cx="44" cy="-3" r="1.5"/></g>
+        <path d="M2 4 L-26 24 L-14 24 L24 6 Z" fill="#f1ece2" stroke="#3d3a35" stroke-width="1.8"/>
+        <ellipse cx="-6" cy="15" rx="11" ry="4.5" fill="#fffdf8" stroke="#3d3a35" stroke-width="1.8"/>
+        <g class="gear" stroke="#3d3a35" stroke-width="1.6"><path d="M-30 10 L-30 16 M40 10 L40 16"/><circle cx="-30" cy="17" r="1.8" fill="#3d3a35"/><circle cx="40" cy="17" r="1.8" fill="#3d3a35"/></g>
+      </g>
     </g>
-    <g class="plane">
-      <path d="M24 0 L-18 -13 L-7 2 Z" fill="#fffdf8" stroke="#3d3a35" stroke-width="2.2"/>
-      <path d="M24 0 L-7 2 L-12 15 Z" fill="#f1ece2" stroke="#3d3a35" stroke-width="2.2"/>
-      <animateMotion dur="2.15s" begin="0s" fill="freeze" rotate="auto" keyPoints="0;0;1" keyTimes="0;0.21;1" calcMode="spline" keySplines="0 0 1 1;0.45 0 0.35 1" path="M200 196 C150 160 132 104 204 92 S330 58 470 -40"/>
-    </g>
-    <text x="200" y="292" text-anchor="middle" class="intro-name">つづくノート</text>
+    <text x="200" y="272" text-anchor="middle" class="intro-copy">勉強と心理学で、次のステップへ。</text>
+    <text x="200" y="294" text-anchor="middle" class="intro-name">つづくノート</text>
   </svg>
 </div>
 
@@ -63,7 +72,7 @@
       <div class="facts">
         <span>月500円</span>
         <span>1グループ10人まで</span>
-        <span>毎週土曜 21:30〜（30分・Google Meet）</span>
+        <span>毎週木曜 21:30〜（30分・Google Meet）</span>
       </div>
       <div class="cta">
         <a class="btn solid js-join" href="#join">参加を申し込む</a>
@@ -126,7 +135,7 @@
     <div class="flow-sheet grid-paper reveal">
       <div class="flow-head">
         <span class="sticky">ある週の進め方</span>
-        <p>毎週土曜 21:30〜22:00／Google Meet</p>
+        <p>毎週木曜 21:30〜22:00／Google Meet</p>
       </div>
       <ol class="timeline">
         <li><time>0:00<small>3分</small></time><div><b>はじめに</b><span>今週の流れの確認と、ひとことずつ今週の調子を。</span></div></li>
@@ -155,11 +164,7 @@
       </ul>
       <p class="note">「21日で習慣になる」という話には、研究の裏づけがありません。続かなくても、それは普通のことです。</p>
     </div>
-    <h3 class="themes-title reveal">最初の月は、全員でこの方法から始めます。</h3>
-    <ul class="themes single">
-      <li class="reveal"><h3>「もし〜なら、〜する」と決める（実行意図）</h3><p>やることを「いつ・どこで」まで決めておくと、行動に移しやすくなる。毎週の宣言はこの考え方です。</p><cite>Gollwitzer (1999)／Gollwitzer &amp; Sheeran (2006)</cite></li>
-    </ul>
-    <p class="note reveal" style="margin-top:1.2em">2か月目からは、参加者それぞれが使っている方法を紹介し合い、気になったものを試していきます。どんな方法が出てくるかは、報告会でのお楽しみです。</p>
+    <p class="themes-lead reveal">どの方法を続けるかは、参加者それぞれが選びます。報告会では、お互いの使っている方法を紹介し合い、気になったものを試していきます。どんな方法が出てくるかは、報告会でのお楽しみです。</p>
     <div class="stance reveal">
       <p><b>心理学の扱い方について：</b>主催者が紹介する方法には、論文や専門書の出典を添えます。参加者どうしの紹介は体験談として聞き、合うかどうかは自分で試して確かめます。「必ず成績が上がる」といった約束はしません。効果には個人差があり、合わなければ別の方法を試せば大丈夫です。</p>
       <p>また、このコミュニティは治療やカウンセリングの場ではありません。心や体の不調があるときは、医療機関などの専門家にご相談ください。</p>
@@ -223,7 +228,7 @@
         <p class="amount">500円<small>／月（税込）</small></p>
         <ul class="spec">
           <li><b>人数</b><span>1グループ10人まで（少人数でも開催します）</span></li>
-          <li><b>開催</b><span>毎週土曜 21:30〜22:00（30分・Google Meet）<small class="sub">参加者の都合により、木曜 21:30 に変える場合があります</small></span></li>
+          <li><b>開催</b><span>毎週木曜 21:30〜22:00（30分・Google Meet）</span></li>
           <li><b>連絡</b><span>Googleカレンダーの招待とメール（グループチャットはありません）</span></li>
           <li><b>支払い</b><span>クレジットカード（Stripe）で毎月自動更新</span></li>
           <li><b>解約</b><span>いつでもお支払い管理ページから。次の更新日より前に解約すれば、それ以降は請求されません</span></li>
@@ -238,7 +243,7 @@
       <ol class="steps">
         <li><div><b>申し込みと支払い</b><span>ニックネームと目指している資格を入力し、カードで支払います。</span></div></li>
         <li><div><b>カレンダーの招待が届く</b><span>24時間以内に、申し込み時のメールアドレスへGoogleカレンダーの招待が届きます。報告会のMeetのリンクは、この招待の中にあります。</span></div></li>
-        <li><div><b>初回の報告会へ</b><span>土曜の21:30に、招待のリンクから参加します。Meetでの表示名は、申し込み時のニックネームにしてください。初回は自己紹介と、最初の宣言づくりから始めます。</span></div></li>
+        <li><div><b>初回の報告会へ</b><span>木曜の21:30に、招待のリンクから参加します。Meetでの表示名は、申し込み時のニックネームにしてください。初回は自己紹介と、最初の宣言づくりから始めます。</span></div></li>
       </ol>
       <p class="note" style="margin-top:1.4em">定員に達したときは申し込みを締め切り、次のグループの募集をお知らせします。</p>
     </div>
@@ -277,7 +282,7 @@
     <span class="label reveal">Q&amp;A</span>
     <h2 id="faq-title" class="reveal">よくある質問</h2>
     <div class="reveal">
-      <details><summary>心理学の知識がなくても参加できますか？</summary><p>はい、大丈夫です。最初の月は全員で同じ方法から始め、報告会で説明するので、予習もいりません。</p></details>
+      <details><summary>心理学の知識がなくても参加できますか？</summary><p>はい、大丈夫です。報告会でほかの参加者が使っている方法を聞けるので、そこから試してみたいものを選べます。予習もいりません。</p></details>
       <details><summary>どんな資格を目指している人が参加していますか？</summary><p>資格の種類は問いません。語学・国家資格・検定など、何かに向けて勉強を続けたい人なら歓迎です。</p></details>
       <details><summary>毎週参加できないときは？</summary><p>欠席しても大丈夫です。連絡もいりません。次に参加したときに、2週間分をまとめて報告してください。</p></details>
       <details><summary>顔を出す必要はありますか？</summary><p>できれば顔を出してもらえると話しやすいですが、カメラオフでも参加できます。</p></details>
@@ -327,7 +332,7 @@
   if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) { done(); return; }
   el.addEventListener('click', function(){ el.classList.add('skip'); setTimeout(done, 400); });
   el.addEventListener('animationend', function(ev){ if (ev.target === el) done(); });
-  setTimeout(done, 4000);
+  setTimeout(done, 5200);
 })();
 </script>
 <script>
