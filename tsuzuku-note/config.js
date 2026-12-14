@@ -9,5 +9,5 @@
 */
 window.SITE_CONFIG = {
   paymentLink: "https://buy.stripe.com/test_bJe5kFaY67eGcra9XmbjW00",   // Stripe 支払いリンク（月額500円）
-  portalUrl: ""      // Stripe お支払い管理ページ（解約・カード変更）
+  portalUrl: "https://billing.stripe.com/p/login/test_bJe5kFaY67eGcra9XmbjW00"      // Stripe お支払い管理ページ（解約・カード変更）
 };
