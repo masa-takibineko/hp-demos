@@ -233,6 +233,17 @@ main,footer{margin-left:var(--rail);}
 .svc-desc{color:var(--ink-2);}
 .svc-tools{margin-top:12px;font-size:0.8rem;color:var(--ink-3);letter-spacing:0.08em;line-height:1.8;}
 
+/* ── Price ── */
+.price-table{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.5vw,32px);margin-top:clamp(48px,6vw,80px);}
+.price-card{border:1px solid var(--rule);border-radius:12px;padding:clamp(24px,3vw,40px) clamp(20px,2.5vw,32px);background:var(--white);transition:box-shadow .4s var(--ease),transform .4s var(--ease);}
+.price-card:hover{box-shadow:0 20px 48px -16px rgba(28,43,58,.18);transform:translateY(-4px);}
+.price-plan{font-family:var(--latin);font-size:0.72rem;letter-spacing:0.26em;color:var(--sea-d);font-weight:500;text-transform:uppercase;}
+.price-name{font-family:var(--mincho);font-weight:600;font-size:clamp(1rem,1.8vw,1.3rem);margin-top:10px;letter-spacing:0.08em;line-height:1.5;}
+.price-amount{font-family:var(--latin);font-weight:200;font-size:clamp(2rem,3.6vw,3.4rem);letter-spacing:-.01em;color:var(--ink);margin-top:16px;line-height:1;}
+.price-amount span{font-size:0.9rem;font-weight:500;letter-spacing:0.04em;color:var(--ink-2);}
+.price-desc{font-size:0.85rem;color:var(--ink-2);margin-top:14px;line-height:1.75;}
+@media(max-width:680px){.price-table{grid-template-columns:1fr;}}
+
 /* ── Works ── */
 .works{background:var(--mist);}
 .work-main{display:grid;grid-template-columns:1.25fr 0.75fr;gap:clamp(30px,5vw,80px);align-items:center;margin-top:clamp(36px,5vw,64px);}
@@ -524,6 +535,27 @@ footer{position:relative;background:var(--paper);padding:clamp(48px,7vw,96px) va
     <div class="step rv" style="--d:.1s"><p class="step-no">2</p><h3>小さくつくって、試す</h3><p>いちばん費用や手間のかかっているものをひとつ選び、まず動くものをお見せします。</p></div>
     <div class="step rv" style="--d:.2s"><p class="step-no">3</p><h3>使いながら、広げる</h3><p>実際に使っていただきながら調整し、ほかの作業にも順に広げていきます。</p></div>
   </div>
+
+  <div class="price-table">
+    <div class="price-card rv">
+      <p class="price-plan">Plan 01</p>
+      <p class="price-name">小さな自動化</p>
+      <p class="price-amount">¥9,800<span>〜</span></p>
+      <p class="price-desc">フォーム連携・集計・転記など、単体の仕組みをひとつ作ります。今も手でやっている繰り返し作業を自動化する入口。</p>
+    </div>
+    <div class="price-card rv" style="--d:.1s">
+      <p class="price-plan">Plan 02</p>
+      <p class="price-name">LINE FAQボット</p>
+      <p class="price-amount">¥29,800<span>〜</span></p>
+      <p class="price-desc">「営業時間は？」「予約方法は？」などのよくある問い合わせをLINEで自動応答。電話代行・受付の代替として。</p>
+    </div>
+    <div class="price-card rv" style="--d:.2s">
+      <p class="price-plan">Plan 03</p>
+      <p class="price-name">LP＋LINE導線</p>
+      <p class="price-amount">¥49,800<span>〜</span></p>
+      <p class="price-desc">集客LP（1ページ）＋LINE公式アカウントへの導線をセットで制作。問い合わせが来る仕組みをまとめて整えます。</p>
+    </div>
+  </div>
 </section>
 
 <!-- ── Works ── -->
@@ -600,7 +632,8 @@ footer{position:relative;background:var(--paper);padding:clamp(48px,7vw,96px) va
     <div class="rv">
       <p class="contact-lead">毎月の外注費・利用料の削減を中心に、Bot開発・HP制作まで、どんな小さなことでもご相談いただけます。初回相談は無料です。</p>
       <div class="contact-actions">
-        <a class="btn" href="mailto:baseball.masa.89@gmail.com"><span>メールで相談してみる</span><i>→</i></a>
+        <a class="btn" href="https://line.me/R/ti/p/@097shkci" target="_blank" rel="noopener"><span>LINEで無料相談を始める</span><i>→</i></a>
+        <a class="link" href="mailto:baseball.masa.89@gmail.com">メールで相談してみる</a>
         <a class="link" href="https://www.instagram.com/takibi__neko" target="_blank" rel="noopener">Instagram でメッセージ</a>
       </div>
     </div>
