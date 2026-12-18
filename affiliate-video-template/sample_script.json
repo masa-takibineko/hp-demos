@@ -1,0 +1,288 @@
+{
+  "_comment": "サンプル台本: Anker PowerExpand モニタースタンド。template.json をコピーしてこのように書き換えてください。",
+  "scenes": [
+    {
+      "id": "hook",
+      "duration": 3,
+      "bg_color": [15, 15, 28],
+      "elements": [
+        {
+          "type": "rect",
+          "x1": 0, "y1": 0, "x2": 1080, "y2": 12,
+          "color": [255, 200, 0]
+        },
+        {
+          "type": "text",
+          "text": "在宅デスクを整えるなら",
+          "size": 64,
+          "color": [200, 200, 200],
+          "x": 540, "y": 660,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "モニタースタンド",
+          "size": 86,
+          "color": [255, 200, 0],
+          "x": 540, "y": 760,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "が最初の正解だった",
+          "size": 64,
+          "color": [255, 255, 255],
+          "x": 540, "y": 900,
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 200, "y1": 1000, "x2": 880, "y2": 1000,
+          "color": [255, 200, 0], "width": 3
+        },
+        {
+          "type": "text",
+          "text": "✓ 首コリ解消  ✓ 机が広くなる  ✓ 1日○円",
+          "size": 42,
+          "color": [180, 230, 180],
+          "x": 540, "y": 1040,
+          "align": "center",
+          "max_width": 960
+        }
+      ]
+    },
+    {
+      "id": "features",
+      "duration": 6,
+      "bg_color": [15, 15, 28],
+      "elements": [
+        {
+          "type": "text",
+          "text": "モニタースタンド",
+          "size": 72,
+          "color": [255, 200, 0],
+          "x": 540, "y": 560,
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 160, "y1": 660, "x2": 920, "y2": 660,
+          "color": [60, 60, 100], "width": 2
+        },
+        {
+          "type": "text",
+          "text": "■ 目線が上がる",
+          "size": 54,
+          "color": [255, 255, 255],
+          "x": 100, "y": 700,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "text": "猫背・首コリの原因は「画面が低すぎる」こと。スタンドで目線を上げるだけで姿勢が変わる。",
+          "size": 40,
+          "color": [180, 180, 200],
+          "x": 100, "y": 770,
+          "align": "left",
+          "max_width": 880
+        },
+        {
+          "type": "text",
+          "text": "■ 机の下に収納スペース",
+          "size": 54,
+          "color": [255, 255, 255],
+          "x": 100, "y": 980,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "text": "スタンドの下にキーボードやノートが置ける。机の上がスッキリして作業に集中できる。",
+          "size": 40,
+          "color": [180, 180, 200],
+          "x": 100, "y": 1050,
+          "align": "left",
+          "max_width": 880
+        },
+        {
+          "type": "text",
+          "text": "■ 組み立て不要",
+          "size": 54,
+          "color": [255, 255, 255],
+          "x": 100, "y": 1240,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "text": "置くだけですぐ使える。設置5秒。",
+          "size": 40,
+          "color": [180, 180, 200],
+          "x": 100, "y": 1310,
+          "align": "left",
+          "max_width": 880
+        }
+      ]
+    },
+    {
+      "id": "cost",
+      "duration": 7,
+      "bg_color": [15, 15, 28],
+      "elements": [
+        {
+          "type": "text",
+          "text": "コスパを計算してみた",
+          "size": 68,
+          "color": [255, 200, 0],
+          "x": 540, "y": 540,
+          "align": "center"
+        },
+        {
+          "type": "rect",
+          "x1": 60, "y1": 660, "x2": 1020, "y2": 950,
+          "color": [25, 25, 45], "radius": 20
+        },
+        {
+          "type": "text",
+          "text": "価格: ¥3,000〜4,000",
+          "size": 60,
+          "color": [255, 255, 255],
+          "x": 540, "y": 690,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "寿命: 約5年（1800日）",
+          "size": 54,
+          "color": [200, 200, 220],
+          "x": 540, "y": 780,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "→ 1日あたり ¥2",
+          "size": 60,
+          "color": [180, 230, 180],
+          "x": 540, "y": 870,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "1日2円で首コリが消える",
+          "size": 54,
+          "color": [255, 200, 0],
+          "x": 540, "y": 1000,
+          "align": "center",
+          "max_width": 900
+        },
+        {
+          "type": "text",
+          "text": "整体1回より安い",
+          "size": 54,
+          "color": [255, 255, 255],
+          "x": 540, "y": 1090,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "在宅仕事が多い人は絶対に元取れる",
+          "size": 48,
+          "color": [180, 180, 200],
+          "x": 540, "y": 1190,
+          "align": "center",
+          "max_width": 920
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "duration": 5,
+      "bg_color": [15, 15, 28],
+      "elements": [
+        {
+          "type": "text",
+          "text": "気になる人はプロフのリンクから",
+          "size": 58,
+          "color": [255, 255, 255],
+          "x": 540, "y": 620,
+          "align": "center",
+          "max_width": 960
+        },
+        {
+          "type": "text",
+          "text": "楽天で詳細をチェックして",
+          "size": 58,
+          "color": [255, 255, 255],
+          "x": 540, "y": 720,
+          "align": "center",
+          "max_width": 960
+        },
+        {
+          "type": "rect",
+          "x1": 160, "y1": 860, "x2": 920, "y2": 980,
+          "color": [220, 0, 0], "radius": 20
+        },
+        {
+          "type": "text",
+          "text": "楽天で見る →",
+          "size": 68,
+          "color": [255, 255, 255],
+          "x": 540, "y": 884,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "@make_your_lifeeasy",
+          "size": 46,
+          "color": [180, 180, 200],
+          "x": 540, "y": 1040,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "デスク・仕事効率化グッズを毎日紹介",
+          "size": 40,
+          "color": [140, 140, 160],
+          "x": 540, "y": 1110,
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "id": "pr",
+      "duration": 3,
+      "bg_color": [15, 15, 28],
+      "elements": [
+        {
+          "type": "rect",
+          "x1": 60, "y1": 760, "x2": 1020, "y2": 1020,
+          "color": [25, 25, 45], "radius": 20
+        },
+        {
+          "type": "text",
+          "text": "#PR",
+          "size": 90,
+          "color": [255, 200, 0],
+          "x": 540, "y": 780,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "この投稿は楽天アフィリエイトを含みます",
+          "size": 42,
+          "color": [180, 180, 200],
+          "x": 540, "y": 900,
+          "align": "center",
+          "max_width": 920
+        },
+        {
+          "type": "text",
+          "text": "#楽天アフィリエイト #在宅ワーク #仕事効率化",
+          "size": 40,
+          "color": [140, 180, 255],
+          "x": 540, "y": 1080,
+          "align": "center",
+          "max_width": 920
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "_comment": "このファイルをコピーしてテキストを書き換えるだけで動画が作れます。シーン構成は変えずに _text_ の中身だけ編集してください。",
+  "scenes": [
+    {
+      "id": "hook",
+      "duration": 3,
+      "_comment": "冒頭3秒：結論先出し（商品名＋ベネフィット）",
+      "bg_color": [15, 15, 28],
+      "elements": [
+        {
+          "type": "rect",
+          "x1": 0, "y1": 0, "x2": 1080, "y2": 12,
+          "color": [255, 200, 0]
+        },
+        {
+          "type": "text",
+          "text": "〇〇するなら",
+          "size": 64,
+          "color": [200, 200, 200],
+          "x": 540, "y": 680,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "商品名",
+          "size": 90,
+          "color": [255, 200, 0],
+          "x": 540, "y": 780,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "が最強だった",
+          "size": 64,
+          "color": [255, 255, 255],
+          "x": 540, "y": 920,
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 200, "y1": 1020, "x2": 880, "y2": 1020,
+          "color": [255, 200, 0], "width": 3
+        },
+        {
+          "type": "text",
+          "text": "✓ ベネフィット1  ✓ ベネフィット2  ✓ ベネフィット3",
+          "size": 42,
+          "color": [180, 230, 180],
+          "x": 540, "y": 1060,
+          "align": "center",
+          "max_width": 960
+        }
+      ]
+    },
+    {
+      "id": "features",
+      "duration": 6,
+      "_comment": "商品の特徴・スペック紹介",
+      "bg_color": [15, 15, 28],
+      "elements": [
+        {
+          "type": "rect",
+          "x1": 60, "y1": 580, "x2": 1020, "y2": 640,
+          "color": [30, 30, 50], "radius": 12
+        },
+        {
+          "type": "text",
+          "text": "商品名",
+          "size": 72,
+          "color": [255, 200, 0],
+          "x": 540, "y": 590,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "■ 特徴1",
+          "size": 54,
+          "color": [255, 255, 255],
+          "x": 100, "y": 760,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "text": "説明テキスト（例：○○なので首・肩が楽になる）",
+          "size": 42,
+          "color": [180, 180, 200],
+          "x": 100, "y": 830,
+          "align": "left",
+          "max_width": 880
+        },
+        {
+          "type": "text",
+          "text": "■ 特徴2",
+          "size": 54,
+          "color": [255, 255, 255],
+          "x": 100, "y": 980,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "text": "説明テキスト（例：組み立て不要、すぐ使える）",
+          "size": 42,
+          "color": [180, 180, 200],
+          "x": 100, "y": 1050,
+          "align": "left",
+          "max_width": 880
+        },
+        {
+          "type": "text",
+          "text": "■ 特徴3",
+          "size": 54,
+          "color": [255, 255, 255],
+          "x": 100, "y": 1200,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "text": "説明テキスト（例：見た目がシンプル、どんな机にも合う）",
+          "size": 42,
+          "color": [180, 180, 200],
+          "x": 100, "y": 1270,
+          "align": "left",
+          "max_width": 880
+        }
+      ]
+    },
+    {
+      "id": "cost",
+      "duration": 7,
+      "_comment": "コスパ計算（数字で説得力を出す）",
+      "bg_color": [15, 15, 28],
+      "elements": [
+        {
+          "type": "text",
+          "text": "コスパを計算してみた",
+          "size": 68,
+          "color": [255, 200, 0],
+          "x": 540, "y": 560,
+          "align": "center"
+        },
+        {
+          "type": "rect",
+          "x1": 60, "y1": 680, "x2": 1020, "y2": 950,
+          "color": [25, 25, 45], "radius": 20
+        },
+        {
+          "type": "text",
+          "text": "価格: ¥○○○○",
+          "size": 60,
+          "color": [255, 255, 255],
+          "x": 540, "y": 710,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "寿命: 約○年（○ヶ月）",
+          "size": 54,
+          "color": [200, 200, 220],
+          "x": 540, "y": 800,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "→ 1日あたり ¥○○",
+          "size": 54,
+          "color": [180, 230, 180],
+          "x": 540, "y": 880,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "コンビニのコーヒー1杯より安い",
+          "size": 48,
+          "color": [255, 200, 0],
+          "x": 540, "y": 1000,
+          "align": "center",
+          "max_width": 900
+        },
+        {
+          "type": "text",
+          "text": "○○の悩みが消えて",
+          "size": 54,
+          "color": [255, 255, 255],
+          "x": 540, "y": 1120,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "作業効率が上がるなら安い",
+          "size": 54,
+          "color": [255, 255, 255],
+          "x": 540, "y": 1200,
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "duration": 5,
+      "_comment": "CTA（楽天リンクへの誘導）",
+      "bg_color": [15, 15, 28],
+      "elements": [
+        {
+          "type": "text",
+          "text": "気になる人はプロフのリンクから",
+          "size": 58,
+          "color": [255, 255, 255],
+          "x": 540, "y": 640,
+          "align": "center",
+          "max_width": 960
+        },
+        {
+          "type": "text",
+          "text": "楽天で詳細を見てみて",
+          "size": 58,
+          "color": [255, 255, 255],
+          "x": 540, "y": 740,
+          "align": "center",
+          "max_width": 960
+        },
+        {
+          "type": "rect",
+          "x1": 160, "y1": 880, "x2": 920, "y2": 1000,
+          "color": [220, 0, 0], "radius": 20
+        },
+        {
+          "type": "text",
+          "text": "楽天で見る →",
+          "size": 68,
+          "color": [255, 255, 255],
+          "x": 540, "y": 904,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "@make_your_lifeeasy",
+          "size": 46,
+          "color": [180, 180, 200],
+          "x": 540, "y": 1060,
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "id": "pr",
+      "duration": 3,
+      "_comment": "PR表記（必須）",
+      "bg_color": [15, 15, 28],
+      "elements": [
+        {
+          "type": "rect",
+          "x1": 60, "y1": 760, "x2": 1020, "y2": 1020,
+          "color": [25, 25, 45], "radius": 20
+        },
+        {
+          "type": "text",
+          "text": "#PR",
+          "size": 90,
+          "color": [255, 200, 0],
+          "x": 540, "y": 780,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "この投稿は楽天アフィリエイトを含みます",
+          "size": 42,
+          "color": [180, 180, 200],
+          "x": 540, "y": 900,
+          "align": "center",
+          "max_width": 920
+        },
+        {
+          "type": "text",
+          "text": "#楽天アフィリエイト #仕事効率化",
+          "size": 42,
+          "color": [140, 180, 255],
+          "x": 540, "y": 1080,
+          "align": "center"
+        }
+      ]
+    }
+  ]
+}
